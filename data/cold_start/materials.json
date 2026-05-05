@@ -1,0 +1,183 @@
+[
+  {
+    "material_id": "M_1001",
+    "type": "theory",
+    "title": "Пунктуация в сложноподчиненном предложении: короткий разбор",
+    "skill_ids": ["RUS_02"],
+    "difficulty": 0.45,
+    "duration_minutes": 12,
+    "pedagogical_value": 0.9,
+    "clarity": 0.85,
+    "stats": {
+      "n_attempts": 1240,
+      "avg_success_rate": 0.78,
+      "abandonment_rate": 0.06,
+      "avg_time_ratio": 1.05
+    },
+    "quality_score": 0.82
+  },
+  {
+    "material_id": "T_2301",
+    "type": "test",
+    "title": "Мини-тест: знаки препинания в сложном предложении",
+    "skill_ids": ["RUS_02"],
+    "difficulty": 0.55,
+    "duration_minutes": 15,
+    "pedagogical_value": 0.88,
+    "clarity": 0.8,
+    "stats": {
+      "n_attempts": 980,
+      "avg_success_rate": 0.71,
+      "abandonment_rate": 0.09,
+      "avg_time_ratio": 1.1
+    }
+  },
+  {
+    "material_id": "P_3104",
+    "type": "practice",
+    "title": "Практика: грамматические ошибки в предложениях",
+    "skill_ids": ["RUS_06"],
+    "difficulty": 0.52,
+    "duration_minutes": 18,
+    "pedagogical_value": 0.92,
+    "clarity": 0.82,
+    "stats": {
+      "n_attempts": 1620,
+      "avg_success_rate": 0.74,
+      "abandonment_rate": 0.05,
+      "avg_time_ratio": 1.02
+    }
+  },
+  {
+    "material_id": "M_3105",
+    "type": "theory",
+    "title": "Грамматические ошибки: 7 частых ловушек ЕГЭ",
+    "skill_ids": ["RUS_06"],
+    "difficulty": 0.4,
+    "duration_minutes": 10,
+    "pedagogical_value": 0.86,
+    "clarity": 0.9,
+    "stats": {
+      "n_attempts": 4,
+      "avg_success_rate": 1.0,
+      "abandonment_rate": 0.0,
+      "avg_time_ratio": 0.95
+    },
+    "_note_for_candidate": "n_attempts=4 — оценка качества по статистике должна быть осторожной"
+  },
+  {
+    "material_id": "E_7001",
+    "type": "exam_probe",
+    "title": "Пробник: блок заданий 7-8 по грамматике и пунктуации",
+    "skill_ids": ["RUS_02", "RUS_06"],
+    "difficulty": 0.72,
+    "duration_minutes": 35,
+    "pedagogical_value": 0.95,
+    "clarity": 0.78,
+    "stats": {
+      "n_attempts": 720,
+      "avg_success_rate": 0.55,
+      "abandonment_rate": 0.18,
+      "avg_time_ratio": 1.15
+    },
+    "quality_score": 0.84
+  },
+  {
+    "material_id": "M_2002",
+    "type": "theory",
+    "title": "Аргументация в сочинении: как не потерять баллы",
+    "skill_ids": ["RUS_03"],
+    "difficulty": 0.5,
+    "duration_minutes": 20,
+    "pedagogical_value": 0.93,
+    "clarity": 0.84,
+    "stats": {
+      "n_attempts": 540,
+      "avg_success_rate": 0.69,
+      "abandonment_rate": 0.07,
+      "avg_time_ratio": 1.08
+    }
+  },
+  {
+    "material_id": "P_2003",
+    "type": "practice",
+    "title": "Практика: подбери аргумент к проблеме текста",
+    "skill_ids": ["RUS_03"],
+    "difficulty": 0.62,
+    "duration_minutes": 25,
+    "pedagogical_value": 0.91,
+    "clarity": 0.76,
+    "stats": {
+      "n_attempts": 410,
+      "avg_success_rate": 0.62,
+      "abandonment_rate": 0.12,
+      "avg_time_ratio": 1.18
+    }
+  },
+  {
+    "material_id": "T_4101",
+    "type": "test",
+    "title": "Средства выразительности: 12 быстрых вопросов",
+    "skill_ids": ["RUS_04"],
+    "difficulty": 0.48,
+    "duration_minutes": 14,
+    "pedagogical_value": 0.82,
+    "clarity": 0.81,
+    "stats": {
+      "n_attempts": 870,
+      "avg_success_rate": 0.73,
+      "abandonment_rate": 0.08,
+      "avg_time_ratio": 0.98
+    },
+    "quality_score": 0.78
+  },
+  {
+    "material_id": "T_5101",
+    "type": "test",
+    "title": "Лексические нормы: повторение перед пробником",
+    "skill_ids": ["RUS_05"],
+    "difficulty": 0.57,
+    "duration_minutes": 16,
+    "pedagogical_value": 0.8,
+    "clarity": 0.79,
+    "stats": {
+      "n_attempts": 320,
+      "avg_success_rate": 0.66,
+      "abandonment_rate": 0.1,
+      "avg_time_ratio": 1.07
+    }
+  },
+  {
+    "material_id": "P_1101",
+    "type": "practice",
+    "title": "Орфография: тренировочный сет на безударные гласные",
+    "skill_ids": ["RUS_01"],
+    "difficulty": 0.5,
+    "duration_minutes": 18,
+    "pedagogical_value": 0.84,
+    "clarity": 0.83,
+    "stats": {
+      "n_attempts": 1110,
+      "avg_success_rate": 0.76,
+      "abandonment_rate": 0.06,
+      "avg_time_ratio": 1.0
+    }
+  },
+  {
+    "material_id": "M_BAD_001",
+    "type": "theory",
+    "title": "Странный материал без целевых навыков",
+    "skill_ids": [],
+    "difficulty": 0.5,
+    "duration_minutes": 20,
+    "pedagogical_value": 0.5,
+    "clarity": 0.5,
+    "stats": {
+      "n_attempts": 12,
+      "avg_success_rate": 0.5,
+      "abandonment_rate": 0.3,
+      "avg_time_ratio": 1.4
+    },
+    "_note_for_candidate": "адверсариальный: пустой skill_ids — не должен попадать в рекомендации"
+  }
+]

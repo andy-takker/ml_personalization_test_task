@@ -1,0 +1,260 @@
+{
+  "_note_for_candidate": "10 синтетических кейсов для прогонки pipeline. Materials берите из data/materials.json. Запускайте через --eval, считайте агрегированные метрики и кладите в README.",
+  "reference_date": "2026-05-04",
+  "cases": [
+    {
+      "case_id": "EV_001_close_exam_weak",
+      "description": "Экзамен через 5 недель, слабые навыки везде, высокая тревожность",
+      "student_profile": {
+        "student_id": 9001,
+        "exam_date": "2026-06-10",
+        "reference_date": "2026-05-04",
+        "goal_score": 75,
+        "anxiety_level": 0.85,
+        "available_minutes_per_day": 75,
+        "fatigue_level": 0.5
+      },
+      "skill_map": {
+        "skills": [
+          {"skill_id": "RUS_01", "title": "Орфография", "mastery": 0.45, "confidence": 0.6, "last_practiced_at": "2026-04-25", "importance_for_exam": 0.9},
+          {"skill_id": "RUS_02", "title": "Пунктуация в сложном предложении", "mastery": 0.30, "confidence": 0.55, "last_practiced_at": "2026-04-15", "importance_for_exam": 0.95},
+          {"skill_id": "RUS_03", "title": "Сочинение: аргументация", "mastery": 0.40, "confidence": 0.45, "last_practiced_at": "2026-04-10", "importance_for_exam": 1.0},
+          {"skill_id": "RUS_06", "title": "Грамматические ошибки", "mastery": 0.35, "confidence": 0.5, "last_practiced_at": "2026-04-12", "importance_for_exam": 0.9}
+        ]
+      },
+      "lesson_result": {
+        "completed_at": "2026-05-03",
+        "items": [
+          {"task_id": "Q1", "skill_id": "RUS_02", "is_correct": false, "points": 0, "max_points": 1, "time_spent_seconds": 110, "expected_time_seconds": 75, "hints_used": 2, "difficulty": 0.5}
+        ]
+      }
+    },
+    {
+      "case_id": "EV_002_far_exam_strong",
+      "description": "Экзамен через год, ученик уверенный, нужны вызовы посложнее",
+      "student_profile": {
+        "student_id": 9002,
+        "exam_date": "2027-06-09",
+        "reference_date": "2026-05-04",
+        "goal_score": 90,
+        "anxiety_level": 0.2,
+        "available_minutes_per_day": 60,
+        "fatigue_level": 0.3
+      },
+      "skill_map": {
+        "skills": [
+          {"skill_id": "RUS_01", "title": "Орфография", "mastery": 0.85, "confidence": 0.85, "last_practiced_at": "2026-05-01", "importance_for_exam": 0.9},
+          {"skill_id": "RUS_02", "title": "Пунктуация в сложном предложении", "mastery": 0.78, "confidence": 0.8, "last_practiced_at": "2026-04-30", "importance_for_exam": 0.95},
+          {"skill_id": "RUS_03", "title": "Сочинение: аргументация", "mastery": 0.72, "confidence": 0.75, "last_practiced_at": "2026-04-29", "importance_for_exam": 1.0},
+          {"skill_id": "RUS_04", "title": "Средства выразительности", "mastery": 0.80, "confidence": 0.78, "last_practiced_at": "2026-04-28", "importance_for_exam": 0.75}
+        ]
+      },
+      "lesson_result": {
+        "completed_at": "2026-05-03",
+        "items": [
+          {"task_id": "Q1", "skill_id": "RUS_03", "is_correct": true, "points": 1, "max_points": 1, "time_spent_seconds": 60, "expected_time_seconds": 90, "hints_used": 0, "difficulty": 0.7}
+        ]
+      }
+    },
+    {
+      "case_id": "EV_003_high_fatigue",
+      "description": "Сильная усталость, мало времени, нужны короткие материалы",
+      "student_profile": {
+        "student_id": 9003,
+        "exam_date": "2026-06-10",
+        "reference_date": "2026-05-04",
+        "goal_score": 70,
+        "anxiety_level": 0.6,
+        "available_minutes_per_day": 30,
+        "fatigue_level": 0.85
+      },
+      "skill_map": {
+        "skills": [
+          {"skill_id": "RUS_02", "title": "Пунктуация в сложном предложении", "mastery": 0.5, "confidence": 0.6, "last_practiced_at": "2026-04-20", "importance_for_exam": 0.95},
+          {"skill_id": "RUS_06", "title": "Грамматические ошибки", "mastery": 0.4, "confidence": 0.55, "last_practiced_at": "2026-04-18", "importance_for_exam": 0.9}
+        ]
+      },
+      "lesson_result": {
+        "completed_at": "2026-05-03",
+        "items": [
+          {"task_id": "Q1", "skill_id": "RUS_06", "is_correct": false, "points": 0, "max_points": 1, "time_spent_seconds": 130, "expected_time_seconds": 80, "hints_used": 2, "difficulty": 0.55}
+        ]
+      }
+    },
+    {
+      "case_id": "EV_004_uneven_skills",
+      "description": "Очень неравномерный профиль: один сильный навык, остальные слабые",
+      "student_profile": {
+        "student_id": 9004,
+        "exam_date": "2026-06-10",
+        "reference_date": "2026-05-04",
+        "goal_score": 75,
+        "anxiety_level": 0.4,
+        "available_minutes_per_day": 60,
+        "fatigue_level": 0.4
+      },
+      "skill_map": {
+        "skills": [
+          {"skill_id": "RUS_01", "title": "Орфография", "mastery": 0.95, "confidence": 0.9, "last_practiced_at": "2026-05-02", "importance_for_exam": 0.9},
+          {"skill_id": "RUS_02", "title": "Пунктуация в сложном предложении", "mastery": 0.30, "confidence": 0.5, "last_practiced_at": "2026-04-10", "importance_for_exam": 0.95},
+          {"skill_id": "RUS_03", "title": "Сочинение: аргументация", "mastery": 0.35, "confidence": 0.45, "last_practiced_at": "2026-04-05", "importance_for_exam": 1.0},
+          {"skill_id": "RUS_06", "title": "Грамматические ошибки", "mastery": 0.40, "confidence": 0.5, "last_practiced_at": "2026-04-12", "importance_for_exam": 0.9}
+        ]
+      },
+      "lesson_result": {
+        "completed_at": "2026-05-03",
+        "items": [
+          {"task_id": "Q1", "skill_id": "RUS_01", "is_correct": true, "points": 1, "max_points": 1, "time_spent_seconds": 50, "expected_time_seconds": 70, "hints_used": 0, "difficulty": 0.5}
+        ]
+      }
+    },
+    {
+      "case_id": "EV_005_cold_start",
+      "description": "Cold start: новый ученик без истории",
+      "student_profile": {
+        "student_id": 9005,
+        "exam_date": "2027-06-09",
+        "reference_date": "2026-05-04",
+        "goal_score": 80,
+        "anxiety_level": 0.3,
+        "available_minutes_per_day": 45,
+        "fatigue_level": 0.2
+      },
+      "skill_map": {
+        "skills": [
+          {"skill_id": "RUS_01", "title": "Орфография", "mastery": 0.5, "confidence": 0.1, "last_practiced_at": null, "importance_for_exam": 0.9},
+          {"skill_id": "RUS_02", "title": "Пунктуация в сложном предложении", "mastery": 0.5, "confidence": 0.1, "last_practiced_at": null, "importance_for_exam": 0.95}
+        ]
+      },
+      "lesson_result": {
+        "completed_at": "2026-05-04",
+        "items": []
+      }
+    },
+    {
+      "case_id": "EV_006_recent_progress",
+      "description": "Ученик в хорошем темпе, недавно подтянул слабый навык",
+      "student_profile": {
+        "student_id": 9006,
+        "exam_date": "2026-06-10",
+        "reference_date": "2026-05-04",
+        "goal_score": 80,
+        "anxiety_level": 0.35,
+        "available_minutes_per_day": 60,
+        "fatigue_level": 0.3
+      },
+      "skill_map": {
+        "skills": [
+          {"skill_id": "RUS_02", "title": "Пунктуация в сложном предложении", "mastery": 0.65, "confidence": 0.7, "last_practiced_at": "2026-05-01", "importance_for_exam": 0.95},
+          {"skill_id": "RUS_03", "title": "Сочинение: аргументация", "mastery": 0.55, "confidence": 0.6, "last_practiced_at": "2026-04-29", "importance_for_exam": 1.0}
+        ]
+      },
+      "lesson_result": {
+        "completed_at": "2026-05-03",
+        "items": [
+          {"task_id": "Q1", "skill_id": "RUS_02", "is_correct": true, "points": 1, "max_points": 1, "time_spent_seconds": 65, "expected_time_seconds": 75, "hints_used": 0, "difficulty": 0.55},
+          {"task_id": "Q2", "skill_id": "RUS_02", "is_correct": true, "points": 1, "max_points": 1, "time_spent_seconds": 70, "expected_time_seconds": 75, "hints_used": 0, "difficulty": 0.6}
+        ]
+      }
+    },
+    {
+      "case_id": "EV_007_adversarial_hints",
+      "description": "Ученик правильно решает только с большим числом подсказок — модель не должна считать это уверенным знанием",
+      "student_profile": {
+        "student_id": 9007,
+        "exam_date": "2026-06-10",
+        "reference_date": "2026-05-04",
+        "goal_score": 70,
+        "anxiety_level": 0.5,
+        "available_minutes_per_day": 60,
+        "fatigue_level": 0.4
+      },
+      "skill_map": {
+        "skills": [
+          {"skill_id": "RUS_06", "title": "Грамматические ошибки", "mastery": 0.5, "confidence": 0.55, "last_practiced_at": "2026-04-20", "importance_for_exam": 0.9}
+        ]
+      },
+      "lesson_result": {
+        "completed_at": "2026-05-03",
+        "items": [
+          {"task_id": "Q1", "skill_id": "RUS_06", "is_correct": true, "points": 1, "max_points": 1, "time_spent_seconds": 220, "expected_time_seconds": 80, "hints_used": 7, "difficulty": 0.55},
+          {"task_id": "Q2", "skill_id": "RUS_06", "is_correct": true, "points": 1, "max_points": 1, "time_spent_seconds": 240, "expected_time_seconds": 80, "hints_used": 8, "difficulty": 0.55}
+        ]
+      }
+    },
+    {
+      "case_id": "EV_008_long_break",
+      "description": "Ученик не учился 60 дней — должен сработать decay/forgetting",
+      "student_profile": {
+        "student_id": 9008,
+        "exam_date": "2026-06-10",
+        "reference_date": "2026-05-04",
+        "goal_score": 75,
+        "anxiety_level": 0.65,
+        "available_minutes_per_day": 60,
+        "fatigue_level": 0.4
+      },
+      "skill_map": {
+        "skills": [
+          {"skill_id": "RUS_01", "title": "Орфография", "mastery": 0.7, "confidence": 0.75, "last_practiced_at": "2026-03-04", "importance_for_exam": 0.9},
+          {"skill_id": "RUS_02", "title": "Пунктуация в сложном предложении", "mastery": 0.6, "confidence": 0.7, "last_practiced_at": "2026-03-01", "importance_for_exam": 0.95},
+          {"skill_id": "RUS_03", "title": "Сочинение: аргументация", "mastery": 0.55, "confidence": 0.65, "last_practiced_at": "2026-03-04", "importance_for_exam": 1.0}
+        ]
+      },
+      "lesson_result": {
+        "completed_at": "2026-05-03",
+        "items": []
+      }
+    },
+    {
+      "case_id": "EV_009_partial_credit",
+      "description": "Задание с частичными баллами (points < max_points), кандидат должен учитывать долю",
+      "student_profile": {
+        "student_id": 9009,
+        "exam_date": "2026-06-10",
+        "reference_date": "2026-05-04",
+        "goal_score": 80,
+        "anxiety_level": 0.4,
+        "available_minutes_per_day": 60,
+        "fatigue_level": 0.4
+      },
+      "skill_map": {
+        "skills": [
+          {"skill_id": "RUS_03", "title": "Сочинение: аргументация", "mastery": 0.6, "confidence": 0.7, "last_practiced_at": "2026-04-28", "importance_for_exam": 1.0}
+        ]
+      },
+      "lesson_result": {
+        "completed_at": "2026-05-03",
+        "items": [
+          {"task_id": "Q1", "skill_id": "RUS_03", "is_correct": false, "points": 3, "max_points": 5, "time_spent_seconds": 510, "expected_time_seconds": 600, "hints_used": 1, "difficulty": 0.7}
+        ]
+      }
+    },
+    {
+      "case_id": "EV_010_master_close_to_one",
+      "description": "Большинство навыков у ученика > 0.9 — критик должен запретить рекомендовать «лёгкие» материалы по таким навыкам",
+      "student_profile": {
+        "student_id": 9010,
+        "exam_date": "2026-06-10",
+        "reference_date": "2026-05-04",
+        "goal_score": 95,
+        "anxiety_level": 0.25,
+        "available_minutes_per_day": 60,
+        "fatigue_level": 0.3
+      },
+      "skill_map": {
+        "skills": [
+          {"skill_id": "RUS_01", "title": "Орфография", "mastery": 0.95, "confidence": 0.9, "last_practiced_at": "2026-05-02", "importance_for_exam": 0.9},
+          {"skill_id": "RUS_02", "title": "Пунктуация в сложном предложении", "mastery": 0.92, "confidence": 0.88, "last_practiced_at": "2026-05-01", "importance_for_exam": 0.95},
+          {"skill_id": "RUS_05", "title": "Лексические нормы", "mastery": 0.55, "confidence": 0.6, "last_practiced_at": "2026-04-15", "importance_for_exam": 0.8}
+        ]
+      },
+      "lesson_result": {
+        "completed_at": "2026-05-03",
+        "items": [
+          {"task_id": "Q1", "skill_id": "RUS_01", "is_correct": true, "points": 1, "max_points": 1, "time_spent_seconds": 50, "expected_time_seconds": 70, "hints_used": 0, "difficulty": 0.55}
+        ]
+      }
+    }
+  ]
+}

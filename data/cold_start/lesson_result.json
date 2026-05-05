@@ -1,0 +1,13 @@
+{
+  "student_id": 2048,
+  "lesson_id": "L_DIAG_001",
+  "lesson_title": "Стартовая диагностика",
+  "completed_at": "2026-05-04",
+  "items": [],
+  "student_feedback": {
+    "difficulty_rating": null,
+    "interest_rating": null,
+    "free_text": null
+  },
+  "_note_for_candidate": "cold start: ученик ещё не делал ни одного урока. Ваш pipeline должен это пережить и дать осмысленные рекомендации."
+}

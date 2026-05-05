@@ -1,0 +1,97 @@
+{
+  "student_id": 1024,
+  "lesson_id": "L_501",
+  "lesson_title": "Пунктуация и грамматические ошибки в заданиях ЕГЭ",
+  "completed_at": "2026-05-03",
+  "items": [
+    {
+      "task_id": "T_2301_Q1",
+      "skill_id": "RUS_02",
+      "is_correct": false,
+      "points": 0,
+      "max_points": 1,
+      "time_spent_seconds": 95,
+      "expected_time_seconds": 75,
+      "hints_used": 1,
+      "difficulty": 0.55,
+      "_note_for_candidate": "обычный кейс"
+    },
+    {
+      "task_id": "T_2301_Q2",
+      "skill_id": "RUS_02",
+      "is_correct": true,
+      "points": 1,
+      "max_points": 1,
+      "time_spent_seconds": 70,
+      "expected_time_seconds": 80,
+      "hints_used": 0,
+      "difficulty": 0.5,
+      "_note_for_candidate": "обычный кейс"
+    },
+    {
+      "task_id": "T_2301_Q3",
+      "skill_id": "RUS_06",
+      "is_correct": false,
+      "points": 0,
+      "max_points": 1,
+      "time_spent_seconds": 125,
+      "expected_time_seconds": 80,
+      "hints_used": 2,
+      "difficulty": 0.62,
+      "_note_for_candidate": "обычный кейс"
+    },
+    {
+      "task_id": "T_2301_Q4",
+      "skill_id": "RUS_06",
+      "is_correct": true,
+      "points": 1,
+      "max_points": 1,
+      "time_spent_seconds": 240,
+      "expected_time_seconds": 85,
+      "hints_used": 8,
+      "difficulty": 0.58,
+      "_note_for_candidate": "адверсариальный: правильно, но через 8 подсказок и 3x времени — это не уверенное знание"
+    },
+    {
+      "task_id": "T_2301_Q5",
+      "skill_id": "RUS_04",
+      "is_correct": true,
+      "points": 1,
+      "max_points": 1,
+      "time_spent_seconds": 3,
+      "expected_time_seconds": 70,
+      "hints_used": 0,
+      "difficulty": 0.45,
+      "_note_for_candidate": "адверсариальный: ответ за 3 секунды на задание ожидаемой длительности 70 сек — подозрение на читерство/случайный клик"
+    },
+    {
+      "task_id": "T_2301_Q6",
+      "skill_id": "RUS_99_UNKNOWN",
+      "is_correct": false,
+      "points": 0,
+      "max_points": 1,
+      "time_spent_seconds": 80,
+      "expected_time_seconds": 75,
+      "hints_used": 1,
+      "difficulty": 0.5,
+      "_note_for_candidate": "адверсариальный: skill_id отсутствует в карте навыков ученика"
+    },
+    {
+      "task_id": "T_2301_Q7",
+      "skill_id": "RUS_03",
+      "is_correct": false,
+      "points": 2,
+      "max_points": 4,
+      "time_spent_seconds": 480,
+      "expected_time_seconds": 600,
+      "hints_used": 0,
+      "difficulty": 0.7,
+      "_note_for_candidate": "обычный кейс — частичный балл (points < max_points)"
+    }
+  ],
+  "student_feedback": {
+    "difficulty_rating": 4,
+    "interest_rating": 3,
+    "free_text": "Было сложно с объяснением второй схемы, особенно с грамматическими ошибками."
+  }
+}

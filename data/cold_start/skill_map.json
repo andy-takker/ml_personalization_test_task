@@ -1,0 +1,55 @@
+{
+  "student_id": 2048,
+  "subject": "Русский язык",
+  "scale": "0.0 means no mastery, 1.0 means stable mastery",
+  "skills": [
+    {
+      "skill_id": "RUS_01",
+      "title": "Орфография",
+      "mastery": 0.5,
+      "confidence": 0.1,
+      "last_practiced_at": null,
+      "importance_for_exam": 0.9
+    },
+    {
+      "skill_id": "RUS_02",
+      "title": "Пунктуация в сложном предложении",
+      "mastery": 0.5,
+      "confidence": 0.1,
+      "last_practiced_at": null,
+      "importance_for_exam": 0.95
+    },
+    {
+      "skill_id": "RUS_03",
+      "title": "Сочинение: аргументация",
+      "mastery": 0.5,
+      "confidence": 0.1,
+      "last_practiced_at": null,
+      "importance_for_exam": 1.0
+    },
+    {
+      "skill_id": "RUS_04",
+      "title": "Средства выразительности",
+      "mastery": 0.5,
+      "confidence": 0.1,
+      "last_practiced_at": null,
+      "importance_for_exam": 0.75
+    },
+    {
+      "skill_id": "RUS_05",
+      "title": "Лексические нормы",
+      "mastery": 0.5,
+      "confidence": 0.1,
+      "last_practiced_at": null,
+      "importance_for_exam": 0.8
+    },
+    {
+      "skill_id": "RUS_06",
+      "title": "Грамматические ошибки",
+      "mastery": 0.5,
+      "confidence": 0.1,
+      "last_practiced_at": null,
+      "importance_for_exam": 0.9
+    }
+  ]
+}

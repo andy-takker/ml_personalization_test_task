@@ -1,0 +1,37 @@
+{
+  "student_id": 1024,
+  "name": "Аня",
+  "grade": 11,
+  "subject": "Русский язык",
+  "exam_date": "2026-06-10",
+  "reference_date": "2026-05-04",
+  "goal_score": 85,
+  "current_score_estimate": 62,
+  "anxiety_level": 0.55,
+  "motivation_type": "результат на экзамене",
+  "learning_style": "короткая теория + практика",
+  "favorite_learning_format": "мини-тесты после короткого объяснения",
+  "feedback_preference": "подробно, без давления",
+  "preferred_tone": "спокойный и поддерживающий",
+  "available_minutes_per_day": 60,
+  "fatigue_level": 0.6,
+  "days_per_week_available": 5,
+  "weekly_schedule": {
+    "mon": 60,
+    "tue": 45,
+    "wed": 0,
+    "thu": 60,
+    "fri": 30,
+    "sat": 90,
+    "sun": 60
+  },
+  "history_summary": {
+    "lessons_last_30_days": 14,
+    "avg_lesson_minutes": 38,
+    "avg_correct_rate": 0.61,
+    "avg_hints_per_task": 0.7,
+    "longest_streak_days": 6,
+    "current_streak_days": 3
+  },
+  "timezone": "Europe/Moscow"
+}

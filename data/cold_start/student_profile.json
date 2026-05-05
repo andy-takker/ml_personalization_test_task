@@ -1,0 +1,37 @@
+{
+  "student_id": 2048,
+  "name": "Кирилл",
+  "grade": 10,
+  "subject": "Русский язык",
+  "exam_date": "2027-06-09",
+  "reference_date": "2026-05-04",
+  "goal_score": 80,
+  "current_score_estimate": null,
+  "anxiety_level": 0.4,
+  "motivation_type": "интерес к предмету",
+  "learning_style": "пока не определено",
+  "favorite_learning_format": "пока не определено",
+  "feedback_preference": "коротко и по делу",
+  "preferred_tone": "нейтральный",
+  "available_minutes_per_day": 45,
+  "fatigue_level": 0.2,
+  "days_per_week_available": 4,
+  "weekly_schedule": {
+    "mon": 45,
+    "tue": 0,
+    "wed": 45,
+    "thu": 0,
+    "fri": 45,
+    "sat": 60,
+    "sun": 0
+  },
+  "history_summary": {
+    "lessons_last_30_days": 0,
+    "avg_lesson_minutes": null,
+    "avg_correct_rate": null,
+    "avg_hints_per_task": null,
+    "longest_streak_days": 0,
+    "current_streak_days": 0
+  },
+  "timezone": "Europe/Moscow"
+}

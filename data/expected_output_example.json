@@ -1,0 +1,188 @@
+{
+  "_note_for_candidate": "Это пример формата итогового JSON, который должен возвращать ваш pipeline (и эндпоинт API). Числа здесь — не правильный ответ, а демонстрация схемы и инвариантов explanations. Если у вас другой подход к моделированию навыков, поля внутри evidence/system_explanation могут быть другими, но обязательные ключи на верхнем уровне должны сохраняться.",
+  "student_id": 1024,
+  "reference_date": "2026-05-03",
+  "updated_skill_map": [
+    {
+      "skill_id": "RUS_06",
+      "title": "Грамматические ошибки",
+      "old_mastery": 0.38,
+      "mastery": 0.21,
+      "delta": -0.17,
+      "confidence": 0.62,
+      "last_practiced_at": "2026-05-03",
+      "last_updated_at": "2026-05-03",
+      "importance_for_exam": 0.9,
+      "reason": "В уроке 2 задания на этот навык: одно неверно с двумя подсказками, второе формально верно, но через 8 подсказок и 3x времени — мы трактуем это не как уверенное знание, а как сильную внешнюю помощь.",
+      "evidence": {
+        "source": "lesson_result",
+        "items_count": 2,
+        "raw_correct_rate": 0.5,
+        "effective_performance": 0.18,
+        "hints_penalty": 0.32,
+        "time_penalty": 0.12,
+        "avg_difficulty": 0.6
+      }
+    },
+    {
+      "skill_id": "RUS_03",
+      "title": "Сочинение: аргументация",
+      "old_mastery": 0.55,
+      "mastery": 0.49,
+      "delta": -0.06,
+      "confidence": 0.55,
+      "last_practiced_at": "2026-05-03",
+      "last_updated_at": "2026-05-03",
+      "importance_for_exam": 1.0,
+      "reason": "Получено 2 балла из 4 при сложности 0.7 — частичный успех ниже ожиданий для текущего уровня.",
+      "evidence": {
+        "source": "lesson_result",
+        "items_count": 1,
+        "partial_credit_ratio": 0.5,
+        "effective_performance": 0.45,
+        "avg_difficulty": 0.7
+      }
+    },
+    {
+      "skill_id": "RUS_01",
+      "title": "Орфография",
+      "old_mastery": 0.72,
+      "mastery": 0.71,
+      "delta": -0.01,
+      "confidence": 0.79,
+      "last_practiced_at": "2026-04-26",
+      "last_updated_at": "2026-05-03",
+      "importance_for_exam": 0.9,
+      "reason": "Навык не практиковался в последнем уроке, прошло 7 дней — небольшое забывание.",
+      "evidence": {
+        "source": "forgetting_curve",
+        "days_since_practice": 7,
+        "decay_factor": 0.014
+      }
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "material_id": "M_3105",
+      "action_type": "repeat_theory",
+      "title": "Грамматические ошибки: 7 частых ловушек ЕГЭ",
+      "target_skills": ["RUS_06"],
+      "estimated_minutes": 10,
+      "priority_score": 0.81,
+      "student_explanation": "Сейчас стоит вернуться к теории по теме 'Грамматические ошибки' — на уроке этот навык дался сложно (mastery упал до 0.21 при важности 0.90). Короткое объяснение на 10 минут поможет закрепить базу перед практикой.",
+      "system_explanation": {
+        "intent": "remediate_weakest_exam_critical_skill",
+        "drivers": ["low_mastery", "high_exam_importance", "recent_failure"],
+        "skill_need_score": 0.82,
+        "computed_quality_score": 0.74,
+        "quality_source": "computed_from_stats_with_low_n_attempts_shrinkage",
+        "difficulty_fit": 0.78,
+        "duration_fit_to_available_time": 1.0,
+        "fatigue_compatibility": 0.85
+      }
+    },
+    {
+      "rank": 2,
+      "material_id": "M_1001",
+      "action_type": "repeat_theory",
+      "title": "Пунктуация в сложноподчиненном предложении: короткий разбор",
+      "target_skills": ["RUS_02"],
+      "estimated_minutes": 12,
+      "priority_score": 0.69,
+      "student_explanation": "Тема 'Пунктуация в сложном предложении' тоже требует внимания (mastery 0.39, важность 0.95). Этот разбор разложит правила по типам конструкций, которые встретились в уроке.",
+      "system_explanation": {
+        "intent": "consolidate_recent_progress",
+        "drivers": ["medium_mastery", "high_exam_importance", "covered_in_recent_lesson"],
+        "skill_need_score": 0.69,
+        "computed_quality_score": 0.82,
+        "quality_source": "from_input",
+        "difficulty_fit": 0.93,
+        "duration_fit_to_available_time": 1.0
+      }
+    },
+    {
+      "rank": 3,
+      "material_id": "T_4101",
+      "action_type": "short_test",
+      "title": "Средства выразительности: 12 быстрых вопросов",
+      "target_skills": ["RUS_04"],
+      "estimated_minutes": 14,
+      "priority_score": 0.42,
+      "student_explanation": "Чтобы не растерять 'Средства выразительности' (mastery 0.60, последняя практика недавно), подойдёт быстрый тест на 14 минут — проверим, что прогресс закрепился.",
+      "system_explanation": {
+        "intent": "consolidate_recent_progress",
+        "drivers": ["medium_mastery", "consolidation_after_correct_lesson_response"],
+        "skill_need_score": 0.4,
+        "computed_quality_score": 0.78,
+        "quality_source": "from_input",
+        "difficulty_fit": 0.88,
+        "duration_fit_to_available_time": 1.0
+      }
+    }
+  ],
+  "risk_flags": [
+    {
+      "type": "skill_gap",
+      "skill_id": "RUS_06",
+      "skill_title": "Грамматические ошибки",
+      "severity": "high",
+      "message": "Важный для экзамена навык упал до 0.21. До экзамена 38 дней."
+    },
+    {
+      "type": "suspicious_signal",
+      "task_id": "T_2301_Q5",
+      "severity": "medium",
+      "message": "Ответ за 3 секунды на задание длительностью 70 сек — сигнал не учитывался при обновлении mastery."
+    },
+    {
+      "type": "data_quality",
+      "task_id": "T_2301_Q6",
+      "severity": "low",
+      "message": "skill_id RUS_99_UNKNOWN отсутствует в карте навыков — задание пропущено при обновлении."
+    }
+  ],
+  "agent_trace": {
+    "iterations": [
+      {
+        "step": 1,
+        "planner_intent": "remediate_weakest_exam_critical_skill",
+        "ranker_top_k_ids": ["P_3104", "M_3105", "E_7001"],
+        "critic_decision": "rejected",
+        "critic_violations": [
+          "fatigue_high_difficulty_mismatch: E_7001 difficulty=0.72 при fatigue=0.6"
+        ]
+      },
+      {
+        "step": 2,
+        "planner_intent": "remediate_weakest_exam_critical_skill (with fatigue constraint)",
+        "ranker_top_k_ids": ["M_3105", "P_3104", "M_1001"],
+        "critic_decision": "rejected",
+        "critic_violations": [
+          "no_skill_diversity: 2 из 3 рекомендаций на RUS_06"
+        ]
+      },
+      {
+        "step": 3,
+        "planner_intent": "remediate_weakest_then_consolidate",
+        "ranker_top_k_ids": ["M_3105", "M_1001", "T_4101"],
+        "critic_decision": "accepted"
+      }
+    ],
+    "final_intent": "remediate_weakest_then_consolidate",
+    "rejected_invariants": [
+      "fatigue_high_difficulty_mismatch",
+      "no_skill_diversity"
+    ]
+  },
+  "meta": {
+    "algorithm_version": "candidate_solution_v1",
+    "uses_llm": false,
+    "deterministic_seed": 42,
+    "notes": [
+      "Mastery обновляется через [подход кандидата].",
+      "Quality score для материалов без quality_score вычисляется через [формула кандидата].",
+      "Агентный слой: planner с N интентами, critic с M инвариантами, до 3 итераций."
+    ]
+  }
+}
