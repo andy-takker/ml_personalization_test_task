@@ -40,7 +40,6 @@ pytest -q
 .
 ├── TASK.md
 ├── README.md
-├── CHECKLIST_FOR_REVIEWER.md
 ├── requirements.txt
 ├── main.py            CLI entrypoint и текущий (слабый) baseline
 ├── api.py             FastAPI scaffold

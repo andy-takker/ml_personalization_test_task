@@ -24,7 +24,6 @@
 .
 ├── TASK.md                       (этот файл)
 ├── README.md                     (как запускать)
-├── CHECKLIST_FOR_REVIEWER.md     (по чему мы будем оценивать)
 ├── requirements.txt
 ├── main.py                       (наивный baseline — переписывайте)
 ├── api.py                        (FastAPI scaffold — расширяйте)
@@ -204,8 +203,6 @@ pytest -q
 | Eval и продуктовые метрики | 10% |
 | Обработка адверсариальных кейсов | 10% |
 | Качество кода и README (структура, trade-offs, что собирать в LMS) | 10% |
-
-Веса в этой таблице — то же, что в `CHECKLIST_FOR_REVIEWER.md`.
 
 ## Что мы НЕ оцениваем
 
